@@ -24,3 +24,4 @@ export const rightData: StatItem[] = [
   { label: 'Glideslope deviation', value: '+0.2 dots', unit: 'dots' },
   { label: 'First officer warning', value: 'No warning recorded' },
 ];
+// tweak
