@@ -29,3 +29,4 @@ export const rightData: StatItem[] = [
 // fix later
 // idk
 // works
+// adjust
