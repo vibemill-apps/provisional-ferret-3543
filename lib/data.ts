@@ -26,3 +26,4 @@ export const rightData: StatItem[] = [
 ];
 // tweak
 // hmm
+// fix later
